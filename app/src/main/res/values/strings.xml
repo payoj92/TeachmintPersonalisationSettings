@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Personalisation Settings</string>
+    <string name="app_subtitle">Teachmint panel configuration</string>
+    <string name="section_idle_screen">IDLE SCREEN</string>
+    <string name="idle_screen_toggle_label">Show idle screen</string>
+    <string name="idle_screen_description">Displays the device code on a chalkboard screen when the panel home screen has been idle for 2 minutes. Students can use the code to join the classroom on the Teachmint app.</string>
+    <string name="section_whiteboard">WHITEBOARD</string>
+    <string name="whiteboard_coming_soon">Settings coming soon</string>
+</resources>
